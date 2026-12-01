@@ -1,9 +1,9 @@
 # GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
-1) My cat's kick hitbox activated (the Console showed "KICK HITBOX ACTIVATED!" from KickAttack.OnEnable()), but it never printed "KICK HITBOX TOUCHED" from OnTriggerEnter2D, so I knew the problem was collision detection, not Player.Kick(). [What you checked first.]
+1) My cat's kick hitbox activated (the Console showed "KICK HITBOX ACTIVATED!" from KickAttack.OnEnable()), but it never printed "KICK HITBOX TOUCHED" from OnTriggerEnter2D, so I knew the problem was collision detection, not Player.Kick(). 
 
-2) In the Inspector, kick_right had a 3D Box Collider, but OnTriggerEnter2D only responds to 2D colliders. I replaced it on both hitboxes with a Box Collider 2D (Is Trigger checked) and shrank it to sit in front of the cat's feet. Then Kickable.Kick() applied AddForce(..., ForceMode2D.Impulse) and the box flew in the kick direction. [What you learned.]
+2) In the Inspector, kick_right had a 3D Box Collider, but OnTriggerEnter2D only responds to 2D colliders. I replaced it on both hitboxes with a Box Collider 2D (Is Trigger checked) and shrank it to sit in front of the cat's feet. Then Kickable.Kick() applied AddForce(..., ForceMode2D.Impulse) and the box flew in the kick direction. 
 
 
 ### Milestone 2
