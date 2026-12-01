@@ -7,7 +7,7 @@
 
 
 ### Milestone 2
-TODO.
+1) While I'm doing the panel for my rarity text, it keeps display the points earn from the items instead of the number of items kicked in that rarity. Following that, the game over UI also displayed the wrong text and calculate the final score incorrectly. 
 
 ## Playtesting Reports
 ### Milestone 1
@@ -19,10 +19,10 @@ Hello! I played your game and I notice that the check box isn't checked when I k
 
 ### Milestone 2
 #### Report 1
-TODO.
+Hi! I played your game. What I really love about your game is that you decorate the game so well. More importantly, I did not find any bugs so far. Congratulations and thank you!!!
 
 #### Report 2
-TODO.
+Hi! I played your game from the discord. And the inly thing is missing is the background music. Congratulations!
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
