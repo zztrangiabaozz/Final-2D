@@ -12,7 +12,7 @@ public class HUD : MonoBehaviour
     [SerializeField] private TMP_Text _rareText;
     [SerializeField] private TMP_Text _timerText;
 
-    private List<ChecklistItemUI> _checklistItems;
+    private List<ChecklistItemUI> _checklistItems = new List<ChecklistItemUI>();
 
     // ------------------------------------------------------------------------
     public void SetRequiredItems (List<GameObject> items)

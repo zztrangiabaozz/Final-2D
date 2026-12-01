@@ -17,12 +17,11 @@ public class GameOverUI : MonoBehaviour
     public void Activate(int commonPoints, int uncommonPoints, int rarePoints, int finalPoints)
     {
         gameObject.SetActive(true);
-        _commonText.text = "Common: " + commonPoints;
-        _uncommonText.text = "Uncommon: " + uncommonPoints;
-        _rareText.text = "Rare: " + rarePoints;
-        _finalText.text = _itemString + finalPoints;
 
-        // Update the points text with the final scores.
+        _commonText.text = "common: " + commonPoints;
+        _uncommonText.text = "uncommon: " + uncommonPoints;
+        _rareText.text = "rare: " + rarePoints;
+        _finalText.text = _itemString + finalPoints;   // "Final score: " + number
     }
 
     // ------------------------------------------------------------------------

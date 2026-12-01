@@ -12,6 +12,7 @@ public class Kickable : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D _rigidbody;
     [SerializeField] private GameObject _explosionVfxPrefab;
+    [SerializeField] private AudioClip _explosionSound;
     // Add a member variable to represent this item's rarity.
     [SerializeField] private ItemRarity _rarity;
 
@@ -34,6 +35,12 @@ public class Kickable : MonoBehaviour
         _wasKicked = true;
 
         _rigidbody.AddForce(new Vector2(force.x, force.y), ForceMode2D.Impulse);
+
+    // Let the GameController know this object was kicked.
+        if (_gameController != null)
+        {
+            _gameController.Kicked(gameObject, _rarity);
+        }
     }
 
     // ------------------------------------------------------------------------
@@ -55,7 +62,14 @@ public class Kickable : MonoBehaviour
         if (_explosionVfxPrefab != null)
         {
             Instantiate(_explosionVfxPrefab, transform.position, Quaternion.identity);
+
         }
+
+        if (_explosionSound != null)
+        {   
+            AudioSource.PlayClipAtPoint(_explosionSound, transform.position);
+        }
+
         Destroy(gameObject);
     }
 }

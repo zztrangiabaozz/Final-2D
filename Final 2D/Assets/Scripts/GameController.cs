@@ -26,6 +26,7 @@ public class GameController : MonoBehaviour
         SetGameEnabled(false);
 
         // Tell the HUD what the required items are.
+        _hud.UpdatePointsText(0, 0, 0);
         _hud.SetRequiredItems(_requiredItems);
     }
 
@@ -53,7 +54,7 @@ public class GameController : MonoBehaviour
         _gameOverUI.gameObject.SetActive(false);
 
         SetGameEnabled(true);
-
+        
         _commonPoints = 0;
         _uncommonPoints = 0;
         _rarePoints = 0;
@@ -75,10 +76,8 @@ public class GameController : MonoBehaviour
     {
         SetGameEnabled(false);
 
-    // Calculate the player's total points.
-        int totalPoints = _commonPoints + _uncommonPoints + _rarePoints;
+        int totalPoints = _commonPoints + (_uncommonPoints * 2) + (_rarePoints * 3);
 
-    // Tell the GameOverUI.
         _gameOverUI.Activate(_commonPoints, _uncommonPoints, _rarePoints, totalPoints);
     }
 
@@ -107,10 +106,10 @@ public class GameController : MonoBehaviour
                 _commonPoints += 1;
                 break;
             case ItemRarity.Uncommon:
-                _uncommonPoints += 2;
+                _uncommonPoints += 1;
                 break;
             case ItemRarity.Rare:
-                _rarePoints += 3;
+                _rarePoints += 1;
                 break;
         }
 
